@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://murtaza-omr.github.io/tech-radar-news/sitemap.xml

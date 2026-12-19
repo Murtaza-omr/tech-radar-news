@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TECH RADAR — رادار التقنية | MURTAZA MEDIA NETWORK</title>
+<meta name="description" content="TECH RADAR: developer community and spotlight — Iraqi developers, GitHub projects, open source, hackathons and interviews. Part of MURTAZA MEDIA NETWORK by Programmer Mortada.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://murtaza-omr.github.io/tech-radar-news/">
+<meta property="og:type" content="website"><meta property="og:title" content="TECH RADAR — Developer Community & Spotlight">
+<meta property="og:description" content="Iraqi developers, GitHub projects, open source, hackathons — real data from GitHub and Hacker News.">
+<meta property="og:url" content="https://murtaza-omr.github.io/tech-radar-news/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%2308121f' stroke='%237dd3fc' stroke-width='6'/%3E%3Ccircle cx='50' cy='50' r='8' fill='%23a78bfa'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"TECH RADAR","url":"https://murtaza-omr.github.io/tech-radar-news/","publisher":{"@type":"Organization","name":"MURTAZA MEDIA NETWORK"}},
+{"@type":"Article","headline":"Mortada: building in public, ten projects a day","datePublished":"2026-12-19","author":{"@type":"Organization","name":"Murtaza Media Network Editorial Desk"},"publisher":{"@type":"Organization","name":"MURTAZA MEDIA NETWORK"},"about":{"@type":"Person","name":"Mortada","alternateName":"المبرمج مرتضى","jobTitle":"Software developer and cybersecurity student","url":"https://github.com/Murtaza-omr","sameAs":["https://github.com/Murtaza-omr","https://www.youtube.com/@MortadaDailyProjects","https://t.me/mr_8200","https://x.com/Mutraza_ai","https://www.instagram.com/hd34"]}}]}
+</script>
+<style>
+:root{--bg:#050b16;--bg2:#081426;--card:#0b1a30;--card2:#0e2140;--line:#1c3a5e;--ice:#7dd3fc;--ice2:#38bdf8;--vio:#a78bfa;--vio2:#8b5cf6;--tx:#e8f2ff;--mut:#9db8d6;--red:#ef2b2b;--ok:#34d399;--warn:#fbbf24}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(1100px 600px at 85% -10%,rgba(139,92,246,.28),transparent 60%),radial-gradient(900px 500px at 0% 0%,rgba(56,189,248,.22),transparent 55%),linear-gradient(180deg,var(--bg),var(--bg2) 40%,var(--bg));color:var(--tx);font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.65;overflow-x:hidden}
+a{color:var(--ice);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1240px;margin:auto;padding:0 18px}
+header{position:sticky;top:0;z-index:50;background:rgba(5,11,22,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;gap:14px;align-items:center;justify-content:space-between;padding:12px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.5px}
+.radar{width:44px;height:44px;border-radius:50%;border:2px solid var(--ice);position:relative;overflow:hidden;background:radial-gradient(circle,transparent 30%,rgba(125,211,252,.15) 31%,transparent 32%,transparent 55%,rgba(125,211,252,.15) 56%,transparent 57%)}
+.radar:before{content:"";position:absolute;inset:0;background:conic-gradient(from 0deg,rgba(125,211,252,.85),transparent 70deg);animation:sweep 3.2s linear infinite}
+.radar:after{content:"";position:absolute;width:8px;height:8px;border-radius:50%;background:var(--vio);top:12px;inset-inline-start:26px;box-shadow:0 0 12px var(--vio)}
+@keyframes sweep{to{transform:rotate(360deg)}}
+.logo b{font-size:1.35rem;background:linear-gradient(90deg,var(--ice),var(--vio));-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo small{display:block;color:var(--mut);font-weight:600;letter-spacing:2px;font-size:.62rem}
+nav{display:flex;gap:14px;flex-wrap:wrap;font-size:.92rem}nav a{color:var(--tx)}
+.btn{background:linear-gradient(90deg,var(--ice2),var(--vio2));color:#fff;border:0;border-radius:999px;padding:9px 18px;font-weight:800;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(56,189,248,.35)}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--tx)}
+input,select,textarea{background:#071426;border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:10px 14px;font:inherit;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ice2)}
+.hero{padding:52px 0 26px;display:grid;grid-template-columns:1.25fr .75fr;gap:26px;align-items:center}
+.kicker{color:var(--ice);font-weight:800;letter-spacing:2px;font-size:.8rem}
+h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.15;margin:.25em 0}
+h1 .grad{background:linear-gradient(90deg,var(--ice),var(--vio));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);font-size:1.08rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+.stat{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center}
+.stat b{font-size:1.5rem;color:var(--ice);display:block}.stat span{color:var(--mut);font-size:.8rem}
+.spot{background:linear-gradient(165deg,rgba(139,92,246,.25),rgba(56,189,248,.12)),var(--card);border:1px solid var(--vio);border-radius:22px;padding:24px;position:relative;overflow:hidden;animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.spot .ball{width:74px;height:74px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#ff8a8a,var(--red) 55%,#8f0d0d);display:grid;place-items:center;font-size:1.7rem;box-shadow:0 14px 34px rgba(239,43,43,.45)}
+.chips{display:flex;gap:9px;flex-wrap:wrap;padding:16px 0}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:999px;padding:7px 15px;cursor:pointer;font-weight:700;transition:.2s}
+.chip:hover,.chip.on{background:linear-gradient(90deg,var(--ice2),var(--vio2));color:#fff;border-color:transparent}
+section{padding:30px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.sec-head h2{margin:0;font-size:1.7rem}.sec-head p{color:var(--mut);margin:4px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{background:linear-gradient(165deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:18px;transition:.25s;position:relative}
+.card:hover{transform:translateY(-5px);border-color:var(--ice2);box-shadow:0 16px 36px rgba(0,0,0,.45)}
+.card h3{margin:.35em 0;font-size:1.05rem;word-break:break-word}.card p{color:var(--mut);font-size:.92rem}
+.tag{display:inline-block;background:rgba(125,211,252,.14);color:var(--ice);border:1px solid rgba(125,211,252,.4);border-radius:999px;padding:2px 10px;font-size:.72rem;font-weight:800}
+.tag.v{background:rgba(167,139,250,.15);color:var(--vio);border-color:rgba(167,139,250,.45)}
+.meta{color:var(--mut);font-size:.8rem;display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+.avatar{width:64px;height:64px;border-radius:18px;border:2px solid var(--ice2);object-fit:cover}
+.devtop{display:flex;gap:14px;align-items:center}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.mini{border:1px solid var(--line);background:#071426;color:var(--tx);border-radius:999px;padding:6px 13px;cursor:pointer;font-weight:700;font-size:.83rem}
+.mini:hover{border-color:var(--ice)}
+.notice{border:1px solid var(--warn);background:rgba(251,191,36,.08);border-radius:16px;padding:16px;color:#fde68a}
+.disclosure{border-inline-start:4px solid var(--vio);background:rgba(139,92,246,.1);border-radius:12px;padding:14px 18px;color:#ddd6fe}
+.article{background:linear-gradient(165deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;padding:28px}
+.article p{color:#cfe2f7}
+.certgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.cert{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;transition:.25s;text-align:start;padding:0;color:var(--tx);font:inherit}
+.cert:hover{transform:translateY(-4px);border-color:var(--vio)}
+.cert img{width:100%;height:170px;object-fit:cover;object-position:top;display:block;background:#fff}
+.cert figcaption{padding:12px 14px;font-size:.88rem}.cert figcaption b{display:block}
+.cert figcaption span{color:var(--warn);font-size:.78rem}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{font-weight:700;font-size:.9rem;display:block;margin:10px 0 5px}
+.modal{position:fixed;inset:0;background:rgba(2,6,14,.82);z-index:90;display:none;place-items:center;padding:18px}
+.modal.open{display:grid}
+.sheet{background:var(--bg2);border:1px solid var(--line);border-radius:22px;max-width:820px;width:100%;max-height:88vh;overflow:auto;padding:28px;position:relative;animation:up .3s}
+@keyframes up{from{transform:translateY(24px);opacity:0}}
+.x{position:absolute;top:14px;inset-inline-end:14px}
+.sheet img.big{width:100%;border-radius:14px;background:#fff}
+footer{border-top:1px solid var(--line);padding:36px 0 90px;color:var(--mut)}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.sab{position:fixed;bottom:20px;inset-inline-end:20px;z-index:80}
+.sab-ball{width:64px;height:64px;border-radius:50%;border:0;cursor:pointer;background:radial-gradient(circle at 32% 28%,#ff9a9a,var(--red) 55%,#8f0d0d);box-shadow:0 12px 30px rgba(239,43,43,.5);position:relative;animation:float 4s ease-in-out infinite}
+.eye{position:absolute;top:22px;width:13px;height:16px;background:#fff;border-radius:50%}
+.eye.l{inset-inline-start:16px}.eye.r{inset-inline-end:16px}
+.pupil{position:absolute;width:6px;height:6px;background:#111;border-radius:50%;top:5px;left:3.5px}
+.sab-panel{position:absolute;bottom:76px;inset-inline-end:0;width:min(360px,88vw);background:var(--bg2);border:1px solid var(--vio);border-radius:20px;padding:16px;display:none;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.sab-panel.open{display:block}
+.chatlog{max-height:260px;overflow:auto;display:flex;flex-direction:column;gap:8px;margin:10px 0}
+.msg{padding:9px 13px;border-radius:14px;font-size:.9rem;max-width:92%}
+.msg.me{align-self:flex-end;background:linear-gradient(90deg,var(--ice2),var(--vio2));color:#fff}
+.msg.bot{align-self:flex-start;background:var(--card2);border:1px solid var(--line)}
+.skel{height:170px;border-radius:18px;background:linear-gradient(100deg,var(--card) 40%,var(--card2) 50%,var(--card) 60%);background-size:200% 100%;animation:sh 1.3s infinite}
+@keyframes sh{to{background-position:-200% 0}}
+.hidden{display:none!important}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}form .row{grid-template-columns:1fr}nav{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="logo"><div class="radar" aria-hidden="true"></div><div><b>TECH RADAR</b><small>MURTAZA MEDIA NETWORK</small></div></div>
+<nav>
+<a href="#spotlight" data-i18n="nSpot">Spotlight</a><a href="#developers" data-i18n="nDevs">Developers</a><a href="#projects" data-i18n="nProj">Projects</a><a href="#community" data-i18n="nComm">Community</a><a href="#submit" data-i18n="nSub">Submit</a><a href="#cms">CMS</a>
+</nav>
+<div style="display:flex;gap:8px"><button class="btn ghost" id="langBtn">English</button><button class="btn" id="bookmarkBtn" data-i18n="bookmarks">Bookmarks</button></div>
+</div></header>
+
+<main class="wrap">
+<div class="hero">
+<div>
+<div class="kicker" data-i18n="kicker">DEVELOPER COMMUNITY • SPOTLIGHT • OPEN SOURCE</div>
+<h1 data-i18n-html="h1">رادار يرصد <span class="grad">المطوّرين والمشاريع</span> الحقيقية</h1>
+<p class="lead" data-i18n="lead">دليل حيّ للمطوّرين العراقيين من GitHub، وعرض مشاريع مفتوحة المصدر، وإطلاقات المجتمع من Hacker News — بيانات حقيقية بمصدر وتاريخ ورابط، بدون أسماء مخترعة.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+<input id="search" style="max-width:380px" data-i18n-ph="searchPh" placeholder="ابحث عن مطوّر أو مشروع…">
+<button class="btn" onclick="document.getElementById('developers').scrollIntoView({behavior:'smooth'})" data-i18n="explore">استكشف</button>
+</div>
+<div class="stats">
+<div class="stat"><b id="stDevs">—</b><span data-i18n="stDevs">مطوّر عراقي على GitHub</span></div>
+<div class="stat"><b>48</b><span data-i18n="stProj">مشروعاً على منصة مرتضى (2026-12-19)</span></div>
+<div class="stat"><b>10</b><span data-i18n="stDay">مشاريع حقيقية يومياً منذ 2026-12-15</span></div>
+<div class="stat"><b id="stHits">—</b><span data-i18n="stHits">إطلاق مجتمع من Hacker News</span></div>
+</div>
+</div>
+<aside class="spot" id="spotlightCard">
+<span class="tag v" data-i18n="spotTag">DEVELOPER SPOTLIGHT</span>
+<div class="ball" style="margin:16px 0">🔴</div>
+<h2 style="margin:.2em 0" data-i18n="spotName">المبرمج مرتضى / Programmer Mortada</h2>
+<p style="color:var(--mut)" data-i18n="spotTxt">مطوّر برمجيات عراقي وطالب أمن سيبراني، صانع Sabouna AI ومنصة مرتضى، ينشر 10 مشاريع حقيقية مختبرة كل يوم.</p>
+<div class="actions"><button class="btn" onclick="openArticle('main')" data-i18n="readProfile">اقرأ الملف الكامل</button>
+<a class="mini" href="https://github.com/Murtaza-omr" target="_blank" rel="noopener">GitHub ↗</a></div>
+</aside>
+</div>
+
+<div class="chips" id="chips" role="tablist"></div>
+<p class="meta" id="filterNote"></p>
+
+<section id="spotlight">
+<div class="sec-head"><div><h2 data-i18n="spotH">🌟 تسليط الضوء: مرتضى</h2><p data-i18n="spotSub">ملف خاص من مكتب تحرير الشبكة — 2026-12-19</p></div>
+<div class="actions"><button class="mini" onclick="shareItem('TECH RADAR — Mortada profile','https://murtaza-omr.github.io/tech-radar-news/')" data-i18n="share">مشاركة</button>
+<button class="mini" onclick="toggleBookmark('mortada-profile','Mortada — TECH RADAR profile','https://murtaza-omr.github.io/tech-radar-news/')" data-i18n="bookmark">حفظ</button></div></div>
+<div class="disclosure" id="disclosure">TECH RADAR is part of Murtaza Media Network, owned by Mortada. This coverage is owner coverage published by his own network, not independent third-party press, and is not sponsored content.</div>
+<article class="article" style="margin-top:16px" data-cats="spotlight iraqi interviews" data-search="mortada مرتضى sabouna">
+<span class="tag v">Developer Spotlight</span> <span class="tag">Iraqi Developers</span>
+<h2 id="mainTitle"></h2>
+<p class="meta"><span>✍️ Murtaza Media Network Editorial Desk</span><span>📅 2026-12-19</span><span data-i18n="srcOwner">المصدر: سجلات الشبكة وروابط المشاريع العامة</span></p>
+<div id="mainBody"></div>
+<div class="actions">
+<a class="mini" href="https://sabouna-ai-production.up.railway.app" target="_blank" rel="noopener">Sabouna AI ↗</a>
+<a class="mini" href="https://murtaza-omr.github.io/" target="_blank" rel="noopener">Mortada Platform ↗</a>
+<a class="mini" href="https://github.com/Murtaza-omr" target="_blank" rel="noopener">GitHub ↗</a>
+<a class="mini" href="https://www.youtube.com/@MortadaDailyProjects" target="_blank" rel="noopener">YouTube @MortadaDailyProjects ↗</a>
+<a class="mini" href="https://t.me/mr_8200" target="_blank" rel="noopener">Telegram @mr_8200 ↗</a>
+<a class="mini" href="https://murtaza-omr.github.io/camera-radar/" target="_blank" rel="noopener">Camera Radar ↗</a>
+<a class="mini" href="https://x.com/Mutraza_ai" target="_blank" rel="noopener">X @Mutraza_ai ↗</a>
+<a class="mini" href="https://www.instagram.com/hd34" target="_blank" rel="noopener">Instagram @hd34 ↗</a>
+</div></article>
+<h3 style="margin-top:26px" data-i18n="seriesH">سلسلة مرتضى القصيرة</h3>
+<div class="grid" id="seriesGrid"></div>
+</section>
+
+<section id="certificates">
+<div class="sec-head"><div><h2>🏆 شهادات مقدمة من مرتضى / Certificates as submitted by Mortada</h2>
+<p data-i18n="wallSub">جدار الإنجازات: فهرس موحّد يربط أقسام الشهادات في منصات الشبكة الخمس — كل بطاقة تفتح القسم الذي تعيش فيه الوثيقة.</p></div></div>
+<div class="notice">هذه الوثائق مقدمة من مرتضى نفسه ولم تتحقق الشبكة منها بشكل مستقل. / These documents were submitted by Mortada himself; the network has not independently verified them.</div>
+<div class="certgrid" id="certGrid" style="margin-top:16px"></div>
+</section>
+
+<section id="developers">
+<div class="sec-head"><div><h2 data-i18n="devH">🌍 دليل المطوّرين حول العالم</h2>
+<p data-i18n="devSub">ملفات GitHub حقيقية عالمية (متابِعون &gt; 10,000) — المصدر: GitHub API، تُجلب مباشرة عند فتح الصفحة.</p></div>
+<button class="mini" onclick="loadGlobalDevs(true)" data-i18n="retry">إعادة المحاولة</button></div>
+<div class="grid" id="globalGrid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+</section>
+
+<section id="iraqi">
+<div class="sec-head"><div><h2 data-i18n="iqH">🇮🇶 مطوّرون عراقيون</h2>
+<p data-i18n="iqSub">حسابات GitHub التي تذكر العراق في موقعها (location:Iraq) — المصدر: GitHub API مباشرة، مع إثراء أول ملفات بالاسم والنبذة والمستودعات والمتابِعين.</p></div>
+<button class="mini" onclick="loadIraqiDevs(true)" data-i18n="retry">إعادة المحاولة</button></div>
+<div class="grid" id="iraqiGrid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+</section>
+
+<section id="projects">
+<div class="sec-head"><div><h2 data-i18n="projH">🚀 عرض المشاريع — GitHub</h2>
+<p data-i18n="projSub">مستودعات مفتوحة المصدر بنجوم &gt; 500 دُفعت حديثاً، مرتبة بالنجوم — المصدر: GitHub API.</p></div>
+<button class="mini" onclick="loadRepos(true)" data-i18n="retry">إعادة المحاولة</button></div>
+<div class="grid" id="repoGrid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+<h3 style="margin-top:28px" data-i18n="mortadaReposH">مشاريع مرتضى الأحدث على GitHub</h3>
+<p style="color:var(--mut)" data-i18n="mortadaReposSub">أحدث مستودعات Murtaza-omr كما يعيدها GitHub API — تغطية مالك الشبكة (انظر الإفصاح أعلاه).</p>
+<div class="grid" id="mortadaGrid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+</section>
+
+<section id="community">
+<div class="sec-head"><div><h2 data-i18n="commH">🧑‍🤝‍🧑 إطلاقات المجتمع — Show HN</h2>
+<p data-i18n="commSub">مشاريع يعرضها صانعوها على Hacker News — المصدر: HN Algolia API، بالعنوان والكاتب والتاريخ والنقاط.</p></div>
+<button class="mini" onclick="loadHN(true)" data-i18n="retry">إعادة المحاولة</button></div>
+<div class="grid" id="hnGrid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+<h3 style="margin-top:28px" data-i18n="hackH">🏁 هاكاثونات ومسابقات</h3>
+<p style="color:var(--mut)" data-i18n="hackSub">قصص Hacker News المطابقة لبحث "hackathon" — تواريخها كما نُشرت، تحقق من الرابط قبل الاعتماد عليها كفعالية قادمة.</p>
+<div class="grid" id="hackGrid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+</section>
+
+<section id="editorial">
+<div class="sec-head"><div><h2 data-i18n="edH">📰 من مكتب التحرير والمجتمع</h2>
+<p data-i18n="edSub">مقابلات وملفات وابتكارات طلابية ومجتمعات معتمدة من CMS المحلي — تظهر هنا بعد الاعتماد وحلول موعدها.</p></div></div>
+<div class="grid" id="edGrid"></div>
+</section>
+
+<section id="authors">
+<div class="sec-head"><div><h2 data-i18n="authH">✍️ الكتّاب والمحررون</h2></div></div>
+<div class="grid">
+<div class="card" data-cats="communities interviews" data-search="editorial desk تحرير"><span class="tag">Author</span><h3>Murtaza Media Network Editorial Desk</h3><p data-i18n="auth1">مكتب تحرير شبكة مرتضى الإعلامية — يكتب الملفات والتغطيات الخاصة مع الإفصاح عن ملكية الشبكة.</p><div class="meta"><span>TECH RADAR</span><span>2026-12-19</span></div></div>
+<div class="card" data-cats="spotlight iraqi" data-search="mortada مرتضى author"><span class="tag v">Owner / Developer</span><h3>المبرمج مرتضى / Programmer Mortada</h3><p data-i18n="auth2">مالك الشبكة وصانع Sabouna AI ومنصة مرتضى — ملفه واحد بين ملفات مطوّرين كثيرين في هذا الدليل.</p><div class="actions"><button class="mini" onclick="openArticle('main')" data-i18n="readProfile">اقرأ الملف الكامل</button><a class="mini" href="https://github.com/Murtaza-omr" target="_blank" rel="noopener">GitHub ↗</a></div></div>
+</div></section>
+
+<section id="submit">
+<div class="sec-head"><div><h2 data-i18n="subH">📬 أرسل مشروعك أو ملفك للمجتمع</h2>
+<p data-i18n="subSub">يُحفظ الإرسال في متصفحك فقط (localStorage) ويدخل قائمة اعتماد تحريرية محلية في CMS — لا يُرسل إلى أي خادم.</p></div></div>
+<form id="submitForm" class="article">
+<div class="row"><div><label data-i18n="fName">الاسم / اسم المستخدم</label><input required name="sname" maxlength="80"></div>
+<div><label data-i18n="fCat">التصنيف</label><select name="fcat" id="submitCat"></select></div></div>
+<div class="row"><div><label data-i18n="fTitle">العنوان</label><input required name="ftitle" maxlength="140"></div>
+<div><label data-i18n="fLink">رابط المشروع/الملف</label><input name="flink" type="url" placeholder="https://github.com/…"></div></div>
+<label data-i18n="fDesc">الوصف</label><textarea required name="fdesc" rows="4" maxlength="1200"></textarea>
+<div class="actions"><button class="btn" type="submit" data-i18n="fSend">حفظ في قائمة الاعتماد المحلية</button><span class="meta" id="submitMsg"></span></div>
+</form>
+<form id="newsForm" class="article" style="margin-top:16px">
+<h3 style="margin-top:0" data-i18n="newsH">📨 نشرة TECH RADAR</h3>
+<p style="color:var(--mut)" data-i18n="newsSub">اشتراك محلي في هذا المتصفح فقط (localStorage) — لا بريد يُرسل فعلياً من هذه الصفحة الثابتة.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><input type="email" required name="email" placeholder="you@example.com" style="max-width:340px"><button class="btn" data-i18n="newsBtn">اشترك محلياً</button><span class="meta" id="newsMsg"></span></div>
+</form>
+</section>
+
+<section id="cms">
+<div class="sec-head"><div><h2>🛠️ CMS — <span data-i18n="cmsH">مكتب التحرير المحلي</span></h2>
+<p data-i18n="cmsSub">إضافة/تعديل/اعتماد/جدولة الملفات والمشاريع والمقابلات والإرسالات — محفوظة في متصفحك فقط (localStorage)، بدون قاعدة بيانات خادم.</p></div></div>
+<form id="cmsForm" class="article">
+<input type="hidden" name="cid">
+<div class="row"><div><label data-i18n="cmsType">النوع</label><select name="ctype"><option value="profile">Profile / ملف مطوّر</option><option value="project">Project / مشروع</option><option value="interview">Interview / مقابلة</option><option value="submission">Submission / إرسال مجتمع</option></select></div>
+<div><label data-i18n="fCat">التصنيف</label><select name="fcat" id="cmsCat"></select></div></div>
+<div class="row"><div><label data-i18n="fTitle">العنوان</label><input required name="ftitle" maxlength="160"></div>
+<div><label data-i18n="fLink">الرابط</label><input name="flink" type="url" placeholder="https://…"></div></div>
+<label data-i18n="fDesc">النص / الوصف</label><textarea required name="fdesc" rows="4" maxlength="3000"></textarea>
+<div class="row"><div><label data-i18n="cmsStatus">الحالة</label><select name="cstatus"><option value="draft">Draft / مسودة</option><option value="approved">Approved / معتمد</option></select></div>
+<div><label data-i18n="cmsWhen">جدولة النشر (اختياري)</label><input name="cwhen" type="datetime-local"></div></div>
+<div class="actions"><button class="btn" type="submit" data-i18n="cmsSave">حفظ محلياً</button><button class="btn ghost" type="button" onclick="cmsReset()" data-i18n="cmsNew">جديد</button><span class="meta" id="cmsMsg"></span></div>
+</form>
+<div class="grid" id="cmsGrid" style="margin-top:16px"></div>
+</section>
+
+<section id="saved">
+<div class="sec-head"><div><h2 data-i18n="savedH">🔖 المحفوظة وسجل القراءة</h2><p data-i18n="savedSub">في متصفحك فقط (localStorage).</p></div></div>
+<div class="grid"><div class="card"><h3 data-i18n="bookmarks">Bookmarks</h3><div id="bmList"></div></div>
+<div class="card"><h3 data-i18n="history">سجل القراءة</h3><div id="histList"></div></div></div>
+</section>
+</main>
+
+<footer><div class="wrap fgrid">
+<div><div class="logo"><div class="radar"></div><div><b>TECH RADAR</b><small>MURTAZA MEDIA NETWORK</small></div></div>
+<p data-i18n="footAbout">منصة مجتمع المطوّرين وتسليط الضوء ضمن شبكة مرتضى الإعلامية — بيانات حقيقية من GitHub وHacker News بمصدر وتاريخ ورابط.</p>
+<p>© 2026 <span data-i18n="credit">المبرمج مرتضى / Programmer Mortada</span></p></div>
+<div><h3 data-i18n="sisters">منصات الشبكة</h3>
+<p><a href="https://murtaza-omr.github.io/dev-pulse-news/">DEV PULSE</a><br>
+<a href="https://murtaza-omr.github.io/cyber-front-news/">CYBER FRONT</a><br>
+<a href="https://murtaza-omr.github.io/ai-insider-news/">AI INSIDER</a><br>
+<a href="https://murtaza-omr.github.io/dev-industry-news/">DEV INDUSTRY</a><br>
+<a href="https://murtaza-omr.github.io/tech-radar-news/">TECH RADAR</a><br>
+<a href="https://murtaza-omr.github.io/">Mortada Platform</a></p></div>
+<div><h3 data-i18n="contact">تواصل</h3>
+<p>Instagram: <a href="https://www.instagram.com/hd34" target="_blank" rel="noopener">@hd34</a><br>
+📞 <a href="tel:+17633422732">+17633422732</a><br>
+📞 <a href="tel:+447576061496">+447576061496</a><br>
+GitHub: <a href="https://github.com/Murtaza-omr" target="_blank" rel="noopener">Murtaza-omr</a><br>
+Telegram: <a href="https://t.me/mr_8200" target="_blank" rel="noopener">@mr_8200</a> • Bot: @SabounaAI_bot</p></div>
+<div><h3 data-i18n="sources">المصادر</h3>
+<p>GitHub API • Hacker News (Algolia) • Sabouna AI<br><span data-i18n="footHonest">عند تعذّر جلب مصدر تظهر رسالة صادقة مع زر إعادة محاولة — لا بيانات بديلة مخترعة.</span></p></div>
+</div></footer>
+
+<div class="modal" id="reader" role="dialog" aria-modal="true"><div class="sheet">
+<button class="mini x" onclick="closeModal('reader')">✕</button><div id="readerBody"></div></div></div>
+<div class="modal" id="lightbox" role="dialog" aria-modal="true"><div class="sheet">
+<button class="mini x" onclick="closeModal('lightbox')">✕</button><div id="lightBody"></div></div></div>
+
+<div class="sab">
+<div class="sab-panel" id="sabPanel">
+<b>🔴 Sabouna AI</b> <span class="meta" data-i18n="sabSub">مساعد TECH RADAR — صُنع بواسطة المبرمج مرتضى</span>
+<div class="chatlog" id="chatlog"></div>
+<div style="display:flex;gap:8px"><input id="chatInput" data-i18n-ph="chatPh" placeholder="اسأل صابونة…"><button class="btn" id="chatSend">➤</button></div>
+</div>
+<button class="sab-ball" id="sabBall" aria-label="Sabouna AI"><span class="eye l"><span class="pupil"></span></span><span class="eye r"><span class="pupil"></span></span></button>
+</div>
+
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let lang=store.get("tr-lang","ar");
+const CATS=[["all","الكل","All"],["spotlight","تسليط الضوء","Developer Spotlight"],["iraqi","مطوّرون عراقيون","Iraqi Developers"],["global","مبتكرون عالميون","Global Innovators"],["github","مشاريع GitHub","GitHub Projects"],["opensource","مفتوح المصدر","Open Source"],["competitions","مسابقات","Competitions"],["hackathons","هاكاثونات","Hackathons"],["interviews","مقابلات","Interviews"],["students","ابتكار الطلاب","Student Innovation"],["communities","مجتمعات","Communities"]];
+const I18N={
+ar:{nSpot:"تسليط الضوء",nDevs:"المطوّرون",nProj:"المشاريع",nComm:"المجتمع",nSub:"أرسل مشروعك",bookmarks:"المحفوظة",kicker:"مجتمع المطوّرين • تسليط الضوء • مفتوح المصدر",h1:'رادار يرصد <span class="grad">المطوّرين والمشاريع</span> الحقيقية',lead:"دليل حيّ للمطوّرين العراقيين والعالميين من GitHub، وعرض مشاريع مفتوحة المصدر، وإطلاقات المجتمع من Hacker News — بيانات حقيقية بمصدر وتاريخ ورابط، بدون أسماء مخترعة.",searchPh:"ابحث عن مطوّر أو مشروع…",explore:"استكشف",stDevs:"مطوّر عراقي على GitHub",stProj:"مشروعاً على منصة مرتضى (2026-12-19)",stDay:"مشاريع حقيقية يومياً منذ 2026-12-15",stHits:"إطلاق مجتمع من Hacker News",spotTag:"تسليط ضوء المطوّر",spotName:"المبرمج مرتضى / Programmer Mortada",spotTxt:"مطوّر برمجيات عراقي وطالب أمن سيبراني، صانع Sabouna AI ومنصة مرتضى، ينشر 10 مشاريع حقيقية مختبرة كل يوم.",readProfile:"اقرأ الملف الكامل",share:"مشاركة",bookmark:"حفظ",spotH:"🌟 تسليط الضوء: مرتضى",spotSub:"ملف خاص من مكتب تحرير الشبكة — 2026-12-19",srcOwner:"المصدر: سجلات الشبكة وروابط المشاريع العامة",seriesH:"سلسلة مرتضى القصيرة",wallSub:"جدار الإنجازات: فهرس موحّد يربط أقسام الشهادات في منصات الشبكة الخمس — كل بطاقة تفتح القسم الذي تعيش فيه الوثيقة.",devH:"🌍 دليل المطوّرين حول العالم",devSub:"ملفات GitHub حقيقية عالمية (متابِعون > 10,000) — المصدر: GitHub API، تُجلب مباشرة عند فتح الصفحة.",iqH:"🇮🇶 مطوّرون عراقيون",iqSub:"حسابات GitHub التي تذكر العراق في موقعها (location:Iraq) — المصدر: GitHub API مباشرة، مع إثراء أول ملفات بالاسم والنبذة والمستودعات والمتابِعين.",retry:"إعادة المحاولة",projH:"🚀 عرض المشاريع — GitHub",projSub:"مستودعات مفتوحة المصدر بنجوم > 500 دُفعت حديثاً، مرتبة بالنجوم — المصدر: GitHub API.",mortadaReposH:"مشاريع مرتضى الأحدث على GitHub",mortadaReposSub:"أحدث مستودعات Murtaza-omr كما يعيدها GitHub API — تغطية مالك الشبكة (انظر الإفصاح أعلاه).",commH:"🧑‍🤝‍🧑 إطلاقات المجتمع — Show HN",commSub:"مشاريع يعرضها صانعوها على Hacker News — المصدر: HN Algolia API، بالعنوان والكاتب والتاريخ والنقاط.",hackH:"🏁 هاكاثونات ومسابقات",hackSub:'قصص Hacker News المطابقة لبحث "hackathon" — تواريخها كما نُشرت، تحقق من الرابط قبل الاعتماد عليها كفعالية قادمة.',edH:"📰 من مكتب التحرير والمجتمع",edSub:"مقابلات وملفات وابتكارات طلابية ومجتمعات معتمدة من CMS المحلي — تظهر هنا بعد الاعتماد وحلول موعدها.",authH:"✍️ الكتّاب والمحررون",auth1:"مكتب تحرير شبكة مرتضى الإعلامية — يكتب الملفات والتغطيات الخاصة مع الإفصاح عن ملكية الشبكة.",auth2:"مالك الشبكة وصانع Sabouna AI ومنصة مرتضى — ملفه واحد بين ملفات مطوّرين كثيرين في هذا الدليل.",subH:"📬 أرسل مشروعك أو ملفك للمجتمع",subSub:"يُحفظ الإرسال في متصفحك فقط (localStorage) ويدخل قائمة اعتماد تحريرية محلية في CMS — لا يُرسل إلى أي خادم.",fName:"الاسم / اسم المستخدم",fCat:"التصنيف",fTitle:"العنوان",fLink:"رابط المشروع/الملف",fDesc:"الوصف",fSend:"حفظ في قائمة الاعتماد المحلية",newsH:"📨 نشرة TECH RADAR",newsSub:"اشتراك محلي في هذا المتصفح فقط (localStorage) — لا بريد يُرسل فعلياً من هذه الصفحة الثابتة.",newsBtn:"اشترك محلياً",cmsH:"مكتب التحرير المحلي",cmsSub:"إضافة/تعديل/اعتماد/جدولة الملفات والمشاريع والمقابلات والإرسالات — محفوظة في متصفحك فقط (localStorage)، بدون قاعدة بيانات خادم.",cmsType:"النوع",cmsStatus:"الحالة",cmsWhen:"جدولة النشر (اختياري)",cmsSave:"حفظ محلياً",cmsNew:"جديد",savedH:"🔖 المحفوظة وسجل القراءة",savedSub:"في متصفحك فقط (localStorage).",history:"سجل القراءة",footAbout:"منصة مجتمع المطوّرين وتسليط الضوء ضمن شبكة مرتضى الإعلامية — بيانات حقيقية من GitHub وHacker News بمصدر وتاريخ ورابط.",credit:"المبرمج مرتضى / Programmer Mortada",sisters:"منصات الشبكة",contact:"تواصل",sources:"المصادر",footHonest:"عند تعذّر جلب مصدر تظهر رسالة صادقة مع زر إعادة محاولة — لا بيانات بديلة مخترعة.",sabSub:"مساعد TECH RADAR — صُنع بواسطة المبرمج مرتضى",chatPh:"اسأل صابونة…"},
+en:{nSpot:"Spotlight",nDevs:"Developers",nProj:"Projects",nComm:"Community",nSub:"Submit",bookmarks:"Bookmarks",kicker:"DEVELOPER COMMUNITY • SPOTLIGHT • OPEN SOURCE",h1:'A radar for <span class="grad">real developers & projects</span>',lead:"A live directory of Iraqi and global developers from GitHub, an open-source project showcase, and community launches from Hacker News — real data with source, date and link, no invented names.",searchPh:"Search a developer or project…",explore:"Explore",stDevs:"Iraqi developers on GitHub",stProj:"projects on Mortada Platform (2026-12-19)",stDay:"real projects daily since 2026-12-15",stHits:"community launches from Hacker News",spotTag:"DEVELOPER SPOTLIGHT",spotName:"المبرمج مرتضى / Programmer Mortada",spotTxt:"Iraqi software developer and cybersecurity student, maker of Sabouna AI and Mortada Platform, publishing 10 tested real projects every day.",readProfile:"Read full profile",share:"Share",bookmark:"Bookmark",spotH:"🌟 Spotlight: Mortada",spotSub:"Special profile by the network Editorial Desk — 2026-12-19",srcOwner:"Source: network records and public project links",seriesH:"The Mortada short series",wallSub:"Achievements wall: one index linking the certificate sections across the network's five platforms — each card opens the section where the document lives.",devH:"🌍 Developer directory — worldwide",devSub:"Real global GitHub profiles (followers > 10,000) — source: GitHub API, fetched live when the page opens.",iqH:"🇮🇶 Iraqi developers",iqSub:"GitHub accounts listing Iraq as their location (location:Iraq) — source: GitHub API live, top profiles enriched with name, bio, repos and followers.",retry:"Retry",projH:"🚀 Project showcase — GitHub",projSub:"Open-source repositories with >500 stars pushed recently, sorted by stars — source: GitHub API.",mortadaReposH:"Mortada's latest GitHub projects",mortadaReposSub:"Latest Murtaza-omr repositories as returned by the GitHub API — network-owner coverage (see disclosure above).",commH:"🧑‍🤝‍🧑 Community launches — Show HN",commSub:"Projects makers show on Hacker News — source: HN Algolia API, with title, author, date and points.",hackH:"🏁 Hackathons & competitions",hackSub:'Hacker News stories matching "hackathon" — dates as published; check the link before treating one as an upcoming event.',edH:"📰 From the Editorial Desk & community",edSub:"Interviews, profiles, student innovation and communities approved in the local CMS — shown here once approved and due.",authH:"✍️ Authors & editors",auth1:"The Murtaza Media Network Editorial Desk — writes profiles and special coverage with network-ownership disclosure.",auth2:"Network owner and maker of Sabouna AI and Mortada Platform — his profile sits among many developers in this directory.",subH:"📬 Submit your project or profile",subSub:"Saved in your browser only (localStorage) into a local editorial approval queue in the CMS — nothing is sent to a server.",fName:"Name / username",fCat:"Category",fTitle:"Title",fLink:"Project/profile link",fDesc:"Description",fSend:"Save to local approval queue",newsH:"📨 TECH RADAR newsletter",newsSub:"A local subscription in this browser only (localStorage) — no email is actually sent from this static page.",newsBtn:"Subscribe locally",cmsH:"Local editorial desk",cmsSub:"Add/edit/approve/schedule profiles, projects, interviews and submissions — stored in your browser only (localStorage), no server database.",cmsType:"Type",cmsStatus:"Status",cmsWhen:"Schedule publish (optional)",cmsSave:"Save locally",cmsNew:"New",savedH:"🔖 Bookmarks & reading history",savedSub:"In your browser only (localStorage).",history:"Reading history",footAbout:"The developer-community and spotlight platform of Murtaza Media Network — real data from GitHub and Hacker News with source, date and link.",credit:"المبرمج مرتضى / Programmer Mortada",sisters:"Network platforms",contact:"Contact",sources:"Sources",footHonest:"If a source cannot be fetched, an honest message with a retry button appears — no invented fallback data.",sabSub:"TECH RADAR assistant — made by Programmer Mortada",chatPh:"Ask Sabouna…"}};
+const t=k=>(I18N[lang]&&I18N[lang][k])||I18N.en[k]||k;
+
+const MAIN={
+ar:{title:"مرتضى: يبني على العلن — عشرة مشاريع حقيقية كل يوم",body:[
+"مرتضى مطوّر برمجيات عراقي وطالب أمن سيبراني، يوقّع أعماله باسم «المبرمج مرتضى / Programmer Mortada». أبرز منتجاته Sabouna AI — مساعد ذكاء اصطناعي حيّ على الويب مع بوت تيليغرام @SabounaAI_bot — ومنصة مرتضى التي جمعت 48 مشروعاً حتى 2026-12-19.",
+"منذ 2026-12-15 ينشر مرتضى 10 مشاريع حقيقية كل يوم، مشروعين في كل من: الأمن السيبراني (دفاعي/تحليلي)، برمجة بايثون، هندسة الدرونات، هندسة الذكاء الاصطناعي، وهندسة الحاسوب. كل مشروع يُختبر قبل النشر ويُرفع إلى GitHub على حسابه Murtaza-omr، وتُعرض المشاريع أيضاً على قناته في يوتيوب @MortadaDailyProjects وقناته في تيليغرام @mr_8200. ومن أعماله المعروفة تطبيق «رادار الكاميرا» الذي يستخدم كاميرا الجهاز لكشف الحركة فعلياً.",
+"طموحات (مُعلنة كطموحات، لا كحقائق منجزة): أن تصبح Sabouna AI مساعداً عربياً يعتمد عليه المطوّرون، وأن تتحول منصته إلى واجهة أعمال موثّقة، وأن يلهم مطوّرين عراقيين آخرين للبناء والنشر على العلن. هذه أهداف يصرّح بها صاحبها، وسيحكم عليها ما يُنشر فعلاً يوماً بعد يوم.",
+"يمكن متابعته على X باسم @Mutraza_ai وعلى إنستغرام @hd34. وتذكير بالإفصاح: هذه التغطية من شبكته هو، لا صحافة مستقلة."]},
+en:{title:"Mortada: building in public — ten real projects a day",body:[
+"Mortada is an Iraqi software developer and cybersecurity student who signs his work «المبرمج مرتضى / Programmer Mortada». His flagship products are Sabouna AI — a live web AI assistant with a Telegram bot, @SabounaAI_bot — and Mortada Platform, which held 48 projects as of 2026-12-19.",
+"Since 2026-12-15 he has published 10 real projects every day, two each in cybersecurity (defensive/analytical), Python programming, drone engineering, AI engineering and computer engineering. Each project is tested before publishing and pushed to GitHub under Murtaza-omr, with videos on his YouTube channel @MortadaDailyProjects and posts on his Telegram channel @mr_8200. A known work is his Camera Radar app, which uses the device camera for real motion detection.",
+"Ambitions (stated as ambitions, not accomplished facts): for Sabouna AI to become an Arabic assistant developers rely on, for his platform to become a verified business presence, and to inspire other Iraqi developers to build and publish in public. These are goals he declares; what actually ships day after day will judge them.",
+"Follow him on X as @Mutraza_ai and on Instagram as @hd34. Disclosure reminder: this coverage comes from his own network, not independent press."]}};
+const SERIES=[
+{id:"journey",cat:"spotlight",ar:["الرحلة","من طالب أمن سيبراني إلى ناشر عشرة مشاريع يومياً: كيف تحوّل البناء اليومي العلني إلى عادة موثّقة بالمستودعات والروابط منذ 2026-12-15."],en:["The journey","From cybersecurity student to publishing ten projects a day: how daily public building became a habit documented by repositories and links since 2026-12-15."]},
+{id:"interests",cat:"spotlight",ar:["اهتمامات برمجية","بايثون، واجهات ويب ثنائية اللغة، ولوحات مؤشرات حقيقية محسوبة من بيانات فعلية — لا عروض وهمية ولا بيانات مزيفة في مشاريعه اليومية."],en:["Programming interests","Python, bilingual web interfaces and dashboards with real computed indicators — no demo dressing and no fake data in his daily projects."]},
+{id:"cyber",cat:"interviews",ar:["تعليم الأمن السيبراني","مشاريع أمن سيبراني دفاعية وتحليلية فقط: ذكاء تهديدات وشبكات ومواقع، تُبنى لتعلّم الحماية لا الاختراق."],en:["Cybersecurity education","Defensive and analytical cybersecurity projects only: threat intelligence, networks and websites, built to learn protection, not intrusion."]},
+{id:"ai",cat:"global",ar:["تجارب الذكاء الاصطناعي","Sabouna AI على الويب وبوت تيليغرام، ومساعد صابونة داخل كل مشروع — تجارب ذكاء اصطناعي عربية تُبنى وتُختبر على العلن."],en:["AI experiments","Sabouna AI on the web and as a Telegram bot, plus a Sabouna assistant inside every project — Arabic AI experiments built and tested in public."]},
+{id:"certs",cat:"students",ar:["الشهادات — قيد التحقق","وثائق قدّمها مرتضى بنفسه وتُعرض في جدار الإنجازات أدناه مع ملاحظة صريحة: الشبكة لم تتحقق منها بشكل مستقل."],en:["Certificates — verification pending","Documents Mortada submitted himself, shown on the achievements wall below with an explicit note: the network has not independently verified them."]},
+{id:"community",cat:"communities",ar:["طموحات للمجتمع العراقي","طموح مُعلن: أن يرى مطوّرين عراقيين أكثر ينشرون مشاريع حقيقية على GitHub ويبنون حضوراً عالمياً من العراق."],en:["Iraqi community ambitions","A declared ambition: to see more Iraqi developers publish real projects on GitHub and build a global presence from Iraq."]}];
+const CERTS=[
+["assets/cert-01.jpg","Google Cybersecurity Professional Certificate (Coursera)","Sep 30, 2026","cyber-front-news","CYBER FRONT"],
+["assets/cert-02.jpg","Harvard SEAS Java Programming, Algorithms, and Software Engineering Principles Certificate of Achievement","September 2026","dev-pulse-news","DEV PULSE"],
+["assets/cert-03.jpg","15th DeepLearning.AI Certificate, Deep Learning Specialization (Tesla University)","August 27, 2026","ai-insider-news","AI INSIDER"],
+["assets/cert-04.jpg","University of Cambridge, Bachelor of Science in Database Programming","September 3rd, 2026","dev-industry-news","DEV INDUSTRY"],
+["assets/cert-05.jpg","Zero-Point Security, Red Team Operator","29 June 2026","cyber-front-news","CYBER FRONT"],
+["assets/cert-06.jpg","OffSec OSWE (OffSec Web Expert)","March 29, 2026","cyber-front-news","CYBER FRONT"],
+["assets/cert-07.jpg","Meta Certified AI Engineering Professional","March 10, 2026","ai-insider-news","AI INSIDER"],
+["assets/cert-08.jpg","Harvard University, Master's Degree in Advanced AI Testing Tool Development","February 1st, 2026","ai-insider-news","AI INSIDER"],
+["assets/cert-09.jpg","Global Certification for iPhone Plus Applications & SSL Suppliers","date shown as [DATE]","dev-industry-news","DEV INDUSTRY"],
+["assets/cert-10.jpg","Codecademy, Python 3 Certificate of Completion","February 15, 2026","dev-pulse-news","DEV PULSE"]];
+function renderCerts(){
+ $("#certGrid").innerHTML=CERTS.map((c,i)=>`<a class="cert" href="https://murtaza-omr.github.io/${c[3]}/#certificates" target="_blank" rel="noopener" data-cats="spotlight students" data-search="${esc(c[1].toLowerCase())}">
+ <img src="${c[0]}" alt="${esc(c[1])}" loading="lazy">
+ <figcaption><b>${esc(c[1])}</b>${esc(c[2])}<br><span>${lang==="ar"?"وثيقة مقدمة من مرتضى — لم تتحقق الشبكة منها بشكل مستقل":"Submitted by Mortada — not independently verified by the network"}</span><br><span style="color:var(--ice)">↗ ${c[4]}</span></figcaption></a>`).join("");
+}
+function renderMain(){
+ $("#mainTitle").textContent=MAIN[lang].title;
+ $("#mainBody").innerHTML=MAIN[lang].body.map(p=>`<p>${esc(p)}</p>`).join("");
+ $("#seriesGrid").innerHTML=SERIES.map(s=>`<div class="card" data-cats="${s.cat} spotlight" data-search="${esc((s.ar[0]+s.en[0]).toLowerCase())}">
+ <span class="tag v">${lang==="ar"?"سلسلة مرتضى":"Mortada series"}</span><h3>${esc(s[lang][0])}</h3><p>${esc(s[lang][1])}</p>
+ <div class="meta"><span>📅 2026-12-19</span><span>Murtaza Media Network Editorial Desk</span></div>
+ <div class="actions"><button class="mini" onclick="openArticle('${s.id}')">${lang==="ar"?"اقرأ":"Read"}</button>
+ <button class="mini" onclick="shareItem('${esc(s[lang][0])}','https://murtaza-omr.github.io/tech-radar-news/#spotlight')">${t("share")}</button></div></div>`).join("");
+}
+function openArticle(id){
+ let title,paras;
+ if(id==="main"){title=MAIN[lang].title;paras=MAIN[lang].body;}
+ else{const s=SERIES.find(x=>x.id===id);if(!s)return;title=s[lang][0];paras=[s[lang][1],
+  lang==="ar"?"هذا نص قصير أصلي من مكتب تحرير شبكة مرتضى الإعلامية ضمن تغطية مالك الشبكة — انظر إفصاح الملكية في قسم تسليط الضوء. الحقائق المذكورة مقتصرة على الروابط والمشاريع العامة الموثّقة هناك."
+  :"An original short text by the Murtaza Media Network Editorial Desk within network-owner coverage — see the ownership disclosure in the Spotlight section. Facts are limited to the public links and projects documented there."];}
+ $("#readerBody").innerHTML=`<span class="tag v">TECH RADAR</span><h2>${esc(title)}</h2>
+ <p class="meta"><span>✍️ Murtaza Media Network Editorial Desk</span><span>📅 2026-12-19</span></p>
+ ${paras.map(p=>`<p>${esc(p)}</p>`).join("")}
+ <div class="disclosure">TECH RADAR is part of Murtaza Media Network, owned by Mortada. This coverage is owner coverage published by his own network, not independent third-party press, and is not sponsored content.</div>
+ <div class="actions"><button class="mini" onclick="shareItem('${esc(title)}','https://murtaza-omr.github.io/tech-radar-news/#spotlight')">${t("share")}</button>
+ <button class="mini" onclick="toggleBookmark('art-${id}','${esc(title)}','https://murtaza-omr.github.io/tech-radar-news/#spotlight')">${t("bookmark")}</button></div>`;
+ $("#reader").classList.add("open");pushHistory(title,"https://murtaza-omr.github.io/tech-radar-news/#spotlight");
+}
+function closeModal(id){$("#"+id).classList.remove("open")}
+$$(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)m.classList.remove("open")}));
+async function shareItem(title,url){
+ const data={title,text:title+" — TECH RADAR",url};
+ try{if(navigator.share){await navigator.share(data);return}}catch(e){}
+ try{await navigator.clipboard.writeText(url);alert(lang==="ar"?"نُسخ الرابط: "+url:"Link copied: "+url)}catch(e){prompt("URL",url)}
+}
+function toggleBookmark(id,title,url){
+ let bm=store.get("tr-bookmarks",[]);
+ if(bm.some(b=>b.id===id)){bm=bm.filter(b=>b.id!==id)}else{bm.unshift({id,title,url,at:new Date().toISOString()})}
+ store.set("tr-bookmarks",bm);renderSaved();
+}
+function pushHistory(title,url){
+ let h=store.get("tr-history",[]).filter(x=>x.url!==url||x.title!==title);
+ h.unshift({title,url,at:new Date().toISOString()});store.set("tr-history",h.slice(0,30));renderSaved();
+}
+function renderSaved(){
+ const bm=store.get("tr-bookmarks",[]),h=store.get("tr-history",[]);
+ $("#bmList").innerHTML=bm.length?bm.map(b=>`<p><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.title)}</a><br><span class="meta">${esc(b.at.slice(0,10))}</span></p>`).join(""):`<p style="color:var(--mut)">${lang==="ar"?"لا محفوظة بعد.":"No bookmarks yet."}</p>`;
+ $("#histList").innerHTML=h.length?h.map(b=>`<p><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.title)}</a><br><span class="meta">${esc(b.at.slice(0,10))}</span></p>`).join(""):`<p style="color:var(--mut)">${lang==="ar"?"لا سجل بعد.":"No history yet."}</p>`;
+}
+
+const fmtD=d=>d?String(d).slice(0,10):"—";
+const num=n=>n==null?"—":Number(n).toLocaleString(lang==="ar"?"ar-IQ":"en-US");
+function failBox(el,src,retryFn,err){
+ el.innerHTML=`<div class="notice" style="grid-column:1/-1">⚠️ ${lang==="ar"?`تعذّر جلب البيانات الحقيقية من ${src} الآن (${esc(err)}). لا نعرض بيانات بديلة مخترعة.`:`Could not fetch real data from ${src} right now (${esc(err)}). No invented fallback data is shown.`}
+ <div class="actions"><button class="mini" onclick="${retryFn}">${t("retry")}</button></div></div>`;
+}
+async function getJSON(url){
+ const r=await fetch(url,{headers:{Accept:"application/vnd.github+json"}});
+ if(r.status===403||r.status===429)throw new Error("rate limit / حد المعدل "+r.status);
+ if(!r.ok)throw new Error("HTTP "+r.status);
+ return r.json();
+}
+function devCard(u,extra,cats){
+ const name=extra&&extra.name?extra.name:u.login;
+ return `<div class="card" data-cats="${cats}" data-search="${esc((u.login+" "+name+" "+((extra&&extra.bio)||"")).toLowerCase())}">
+ <div class="devtop"><img class="avatar" src="${esc(u.avatar_url)}" alt="${esc(u.login)}" loading="lazy">
+ <div><h3 style="margin:0">${esc(name)}</h3><span class="meta">@${esc(u.login)}</span></div></div>
+ ${extra&&extra.bio?`<p>${esc(extra.bio)}</p>`:`<p>${lang==="ar"?"ملف GitHub عام — افتحه لعرض النبذة والمشاريع.":"Public GitHub profile — open it for bio and projects."}</p>`}
+ <div class="meta">${extra?`<span>📦 ${num(extra.public_repos)} repos</span><span>👥 ${num(extra.followers)} followers</span><span>📅 ${fmtD(extra.created_at)}</span>`:""}
+ <span>Source: GitHub API</span></div>
+ <div class="actions"><button class="mini" onclick="openDev('${esc(u.login)}')">${lang==="ar"?"الملف":"Profile"}</button>
+ <a class="mini" href="${esc(u.html_url)}" target="_blank" rel="noopener">GitHub ↗</a>
+ <button class="mini" onclick="toggleBookmark('dev-${esc(u.login)}','@${esc(u.login)} — GitHub','${esc(u.html_url)}')">${t("bookmark")}</button></div></div>`;
+}
+async function enrich(users,n){
+ const out={};
+ await Promise.all(users.slice(0,n).map(async u=>{
+  try{out[u.login]=await getJSON("https://api.github.com/users/"+encodeURIComponent(u.login))}catch(e){out[u.login]=null}
+ }));
+ return out;
+}
+async function loadGlobalDevs(force){
+ const el=$("#globalGrid");el.innerHTML='<div class="skel"></div><div class="skel"></div><div class="skel"></div>';
+ try{
+  const q=encodeURIComponent("followers:>10000 type:user");
+  const d=await getJSON(`https://api.github.com/search/users?q=${q}&sort=followers&order=desc&per_page=12`);
+  const ex=await enrich(d.items,6);
+  el.innerHTML=d.items.map(u=>devCard(u,ex[u.login],"global spotlight communities")).join("");
+  applyFilter();
+ }catch(e){failBox(el,"GitHub API","loadGlobalDevs(true)",e.message)}
+}
+async function loadIraqiDevs(force){
+ const el=$("#iraqiGrid");el.innerHTML='<div class="skel"></div><div class="skel"></div><div class="skel"></div>';
+ try{
+  const d=await getJSON("https://api.github.com/search/users?q=location:Iraq+type:user&per_page=24");
+  $("#stDevs").textContent=num(d.total_count);
+  const ex=await enrich(d.items,6);
+  el.innerHTML=d.items.map(u=>devCard(u,ex[u.login],"iraqi spotlight communities")).join("");
+  applyFilter();
+ }catch(e){failBox(el,"GitHub API","loadIraqiDevs(true)",e.message)}
+}
+async function openDev(login){
+ $("#readerBody").innerHTML=`<p>${lang==="ar"?"جارٍ جلب ملف GitHub الحقيقي…":"Fetching the real GitHub profile…"}</p>`;
+ $("#reader").classList.add("open");
+ try{
+  const u=await getJSON("https://api.github.com/users/"+encodeURIComponent(login));
+  $("#readerBody").innerHTML=`<div class="devtop"><img class="avatar" src="${esc(u.avatar_url)}" alt="${esc(u.login)}">
+  <div><h2 style="margin:0">${esc(u.name||u.login)}</h2><span class="meta">@${esc(u.login)}${u.location?" • 📍 "+esc(u.location):""}</span></div></div>
+  ${u.bio?`<p>${esc(u.bio)}</p>`:""}
+  <div class="stats" style="grid-template-columns:repeat(3,1fr)">
+  <div class="stat"><b>${num(u.public_repos)}</b><span>public repos</span></div>
+  <div class="stat"><b>${num(u.followers)}</b><span>followers</span></div>
+  <div class="stat"><b>${num(u.following)}</b><span>following</span></div></div>
+  <p class="meta"><span>📅 ${lang==="ar"?"انضم":"Joined"} ${fmtD(u.created_at)}</span><span>Source: GitHub API</span></p>
+  <div class="actions"><a class="btn" href="${esc(u.html_url)}" target="_blank" rel="noopener">GitHub ↗</a>
+  ${u.blog?`<a class="mini" href="${esc(u.blog.startsWith("http")?u.blog:"https://"+u.blog)}" target="_blank" rel="noopener">Website ↗</a>`:""}
+  <button class="mini" onclick="shareItem('@${esc(u.login)} on GitHub','${esc(u.html_url)}')">${t("share")}</button></div>`;
+  pushHistory("@"+u.login+" — GitHub",u.html_url);
+ }catch(e){
+  $("#readerBody").innerHTML=`<div class="notice">⚠️ ${lang==="ar"?"تعذّر جلب الملف من GitHub API الآن":"Could not fetch this profile from the GitHub API now"} (${esc(e.message)}).
+  <div class="actions"><button class="mini" onclick="openDev('${esc(login)}')">${t("retry")}</button>
+  <a class="mini" href="https://github.com/${esc(login)}" target="_blank" rel="noopener">GitHub ↗</a></div></div>`;
+ }
+}
+function repoCard(r,cats){
+ return `<div class="card" data-cats="${cats}" data-search="${esc((r.full_name+" "+(r.description||"")+" "+(r.language||"")).toLowerCase())}">
+ <span class="tag">${esc(r.language||"Code")}</span> <span class="tag v">★ ${num(r.stargazers_count)}</span>
+ <h3>${esc(r.full_name)}</h3><p>${esc(r.description||(lang==="ar"?"بدون وصف في GitHub.":"No description on GitHub."))}</p>
+ <div class="meta"><span>🍴 ${num(r.forks_count)}</span><span>📅 ${fmtD(r.pushed_at)}</span><span>Source: GitHub API</span></div>
+ <div class="actions"><a class="mini" href="${esc(r.html_url)}" target="_blank" rel="noopener">GitHub ↗</a>
+ ${r.homepage?`<a class="mini" href="${esc(r.homepage)}" target="_blank" rel="noopener">Live ↗</a>`:""}
+ <button class="mini" onclick="toggleBookmark('repo-${esc(r.full_name)}','${esc(r.full_name)}','${esc(r.html_url)}')">${t("bookmark")}</button>
+ <button class="mini" onclick="shareItem('${esc(r.full_name)}','${esc(r.html_url)}')">${t("share")}</button></div></div>`;
+}
+async function loadRepos(force){
+ const el=$("#repoGrid"),el2=$("#mortadaGrid");
+ el.innerHTML='<div class="skel"></div><div class="skel"></div><div class="skel"></div>';
+ el2.innerHTML='<div class="skel"></div><div class="skel"></div><div class="skel"></div>';
+ const recent=new Date(Date.now()-45*864e5).toISOString().slice(0,10);
+ try{
+  const q=encodeURIComponent("stars:>500 pushed:>"+recent);
+  const d=await getJSON(`https://api.github.com/search/repositories?q=${q}&sort=stars&order=desc&per_page=12`);
+  el.innerHTML=d.items.map(r=>repoCard(r,"github opensource global")).join("");
+ }catch(e){failBox(el,"GitHub API","loadRepos(true)",e.message)}
+ try{
+  const d=await getJSON("https://api.github.com/users/Murtaza-omr/repos?sort=updated&per_page=12");
+  el2.innerHTML=d.map(r=>repoCard(r,"github opensource iraqi spotlight")).join("");
+ }catch(e){failBox(el2,"GitHub API","loadRepos(true)",e.message)}
+ applyFilter();
+}
+function hnCard(h,cats){
+ const link=h.url||("https://news.ycombinator.com/item?id="+h.objectID);
+ return `<div class="card" data-cats="${cats}" data-search="${esc((h.title+" "+h.author).toLowerCase())}">
+ <span class="tag">Hacker News</span> <span class="tag v">▲ ${num(h.points)}</span>
+ <h3>${esc(h.title)}</h3>
+ <div class="meta"><span>✍️ ${esc(h.author)}</span><span>📅 ${fmtD(h.created_at)}</span><span>💬 ${num(h.num_comments)}</span><span>Source: HN Algolia API</span></div>
+ <div class="actions"><a class="mini" href="${esc(link)}" target="_blank" rel="noopener">${lang==="ar"?"الرابط":"Link"} ↗</a>
+ <a class="mini" href="https://news.ycombinator.com/item?id=${esc(h.objectID)}" target="_blank" rel="noopener">HN ↗</a>
+ <button class="mini" onclick="toggleBookmark('hn-${esc(h.objectID)}','${esc(h.title.replace(/'/g,""))}','${esc(link)}')">${t("bookmark")}</button></div></div>`;
+}
+async function loadHN(force){
+ const el=$("#hnGrid"),el2=$("#hackGrid");
+ el.innerHTML='<div class="skel"></div><div class="skel"></div><div class="skel"></div>';
+ el2.innerHTML='<div class="skel"></div><div class="skel"></div><div class="skel"></div>';
+ try{
+  const d=await getJSON("https://hn.algolia.com/api/v1/search?tags=show_hn&hitsPerPage=30");
+  const hits=[...d.hits].sort((a,b)=>b.created_at_i-a.created_at_i).slice(0,12);
+  $("#stHits").textContent=num(d.hits.length);
+  el.innerHTML=hits.map(h=>hnCard(h,"communities global students")).join("");
+ }catch(e){failBox(el,"Hacker News Algolia API","loadHN(true)",e.message)}
+ try{
+  const d=await getJSON("https://hn.algolia.com/api/v1/search?query=hackathon&tags=story&hitsPerPage=20");
+  const hits=[...d.hits].sort((a,b)=>b.created_at_i-a.created_at_i).slice(0,9);
+  el2.innerHTML=hits.map(h=>hnCard(h,"hackathons competitions communities")).join("");
+ }catch(e){failBox(el2,"Hacker News Algolia API","loadHN(true)",e.message)}
+ applyFilter();
+}
+
+let activeCat="all";
+function renderChips(){
+ $("#chips").innerHTML=CATS.map(c=>`<button class="chip ${c[0]===activeCat?"on":""}" data-cat="${c[0]}">${lang==="ar"?c[1]:c[2]}</button>`).join("");
+ $$("#chips .chip").forEach(b=>b.onclick=()=>{activeCat=b.dataset.cat;renderChips();applyFilter()});
+ const opts=CATS.slice(1).map(c=>`<option value="${c[0]}">${lang==="ar"?c[1]:c[2]}</option>`).join("");
+ $("#submitCat").innerHTML=opts;$("#cmsCat").innerHTML=opts;
+}
+function applyFilter(){
+ const q=($("#search").value||"").trim().toLowerCase();let shown=0;
+ $$("[data-cats]").forEach(card=>{
+  const okCat=activeCat==="all"||card.dataset.cats.split(" ").includes(activeCat);
+  const okQ=!q||(card.dataset.search||"").includes(q)||card.textContent.toLowerCase().includes(q);
+  const show=okCat&&okQ;card.classList.toggle("hidden",!show);if(show)shown++;
+ });
+ $("#filterNote").textContent=(activeCat!=="all"||q)?(lang==="ar"?`عرض ${shown} بطاقة مطابقة للفلتر/البحث.`:`Showing ${shown} cards matching filter/search.`):"";
+}
+$("#search").addEventListener("input",applyFilter);
+$("#bookmarkBtn").onclick=()=>document.getElementById("saved").scrollIntoView({behavior:"smooth"});
+
+/* ---- Local editorial CMS + submissions (browser-only localStorage) ---- */
+const cmsAll=()=>store.get("tr-cms",[]);
+const cmsSaveAll=v=>store.set("tr-cms",v);
+function cmsReset(){$("#cmsForm").reset();$("#cmsForm").cid.value="";$("#cmsMsg").textContent=""}
+function renderCMS(){
+ const items=cmsAll();
+ $("#cmsGrid").innerHTML=items.length?items.map(it=>`<div class="card">
+ <span class="tag">${esc(it.type)}</span> <span class="tag v">${esc(it.status)}${it.when?" • ⏰ "+esc(it.when.replace("T"," ")):""}</span>
+ <h3>${esc(it.title)}</h3><p>${esc(it.desc.slice(0,180))}</p>
+ <div class="meta"><span>${esc(it.cat)}</span><span>${fmtD(it.at)}</span><span>localStorage</span></div>
+ <div class="actions">
+ <button class="mini" onclick="cmsEdit('${it.id}')">${lang==="ar"?"تعديل":"Edit"}</button>
+ <button class="mini" onclick="cmsApprove('${it.id}')">${lang==="ar"?"اعتماد":"Approve"}</button>
+ <button class="mini" onclick="cmsDelete('${it.id}')">${lang==="ar"?"حذف":"Delete"}</button>
+ ${it.link?`<a class="mini" href="${esc(it.link)}" target="_blank" rel="noopener">↗</a>`:""}
+ </div></div>`).join(""):`<p style="color:var(--mut)">${lang==="ar"?"لا عناصر محلية بعد — أضف ملفاً أو مشروعاً أو مقابلة، أو استقبل إرسالات المجتمع هنا.":"No local items yet — add a profile, project or interview, or receive community submissions here."}</p>`;
+ const now=Date.now();
+ const live=items.filter(it=>it.status==="approved"&&(!it.when||new Date(it.when).getTime()<=now));
+ $("#edGrid").innerHTML=live.length?live.map(it=>`<div class="card" data-cats="${esc(it.cat)} interviews communities students" data-search="${esc((it.title+" "+it.desc).toLowerCase())}">
+ <span class="tag">${esc(it.type)}</span><h3>${esc(it.title)}</h3><p>${esc(it.desc)}</p>
+ <div class="meta"><span>📅 ${fmtD(it.at)}</span><span>${lang==="ar"?"مصدر: CMS محلي معتمد":"Source: approved local CMS"}</span></div>
+ ${it.link?`<div class="actions"><a class="mini" href="${esc(it.link)}" target="_blank" rel="noopener">↗</a></div>`:""}</div>`).join("")
+ :`<div class="notice" style="grid-column:1/-1">${lang==="ar"?"لا مقابلات أو ملفات مجتمع معتمدة بعد في هذا المتصفح. أرسل مشروعك أعلاه أو أضف عنصراً في CMS واعتمده ليظهر هنا — لا محتوى مخترع.":"No approved community interviews or profiles in this browser yet. Submit above or add and approve a CMS item to appear here — no invented content."}</div>`;
+ applyFilter();
+}
+function cmsEdit(id){
+ const it=cmsAll().find(x=>x.id===id);if(!it)return;const f=$("#cmsForm");
+ f.cid.value=it.id;f.ctype.value=it.type;f.fcat.value=it.cat;f.ftitle.value=it.title;f.flink.value=it.link||"";
+ f.fdesc.value=it.desc;f.cstatus.value=it.status;f.cwhen.value=it.when||"";
+ f.scrollIntoView({behavior:"smooth"});
+}
+function cmsApprove(id){const v=cmsAll().map(x=>x.id===id?{...x,status:"approved"}:x);cmsSaveAll(v);renderCMS()}
+function cmsDelete(id){cmsSaveAll(cmsAll().filter(x=>x.id!==id));renderCMS()}
+$("#cmsForm").addEventListener("submit",e=>{
+ e.preventDefault();const f=e.target;const v=cmsAll();
+ const item={id:f.cid.value||("cms-"+Date.now()),type:f.ctype.value,cat:f.fcat.value,title:f.ftitle.value.trim(),
+ link:f.flink.value.trim(),desc:f.fdesc.value.trim(),status:f.cstatus.value,when:f.cwhen.value,at:new Date().toISOString()};
+ const i=v.findIndex(x=>x.id===item.id);if(i>=0)v[i]={...v[i],...item};else v.unshift(item);
+ cmsSaveAll(v);renderCMS();cmsReset();
+ $("#cmsMsg").textContent=lang==="ar"?"حُفظ محلياً في متصفحك.":"Saved locally in your browser.";
+});
+$("#submitForm").addEventListener("submit",e=>{
+ e.preventDefault();const f=e.target;const v=cmsAll();
+ v.unshift({id:"sub-"+Date.now(),type:"submission",cat:f.fcat.value,title:f.ftitle.value.trim(),
+ link:f.flink.value.trim(),desc:(f.sname.value.trim()+" — "+f.fdesc.value.trim()),status:"draft",when:"",at:new Date().toISOString()});
+ cmsSaveAll(v);renderCMS();f.reset();renderChips();
+ $("#submitMsg").textContent=lang==="ar"?"حُفظ في قائمة الاعتماد التحريرية المحلية (متصفحك فقط).":"Saved to the local editorial approval queue (your browser only).";
+});
+$("#newsForm").addEventListener("submit",e=>{
+ e.preventDefault();const email=e.target.email.value.trim();
+ const list=store.get("tr-newsletter",[]);if(!list.includes(email))list.push(email);
+ store.set("tr-newsletter",list);
+ $("#newsMsg").textContent=lang==="ar"?"اشتراك محلي محفوظ في متصفحك فقط.":"Local subscription saved in your browser only.";
+ e.target.reset();
+});
+
+/* ---- Sabouna AI assistant ---- */
+const chatHist=[];
+function addMsg(txt,who){const d=document.createElement("div");d.className="msg "+who;d.textContent=txt;$("#chatlog").appendChild(d);$("#chatlog").scrollTop=1e6}
+function localAnswer(q){
+ const s=q.toLowerCase();
+ if(/who.*(made|built|created)|من صنع|من طور|صانع/.test(s))return lang==="ar"?"أنا صابونة AI، صُنعت بواسطة المبرمج مرتضى / Programmer Mortada.":"I am Sabouna AI, made by Programmer Mortada (المبرمج مرتضى).";
+ if(/your name|اسمك|من انت|من أنت/.test(s))return lang==="ar"?"اسمي صابونة AI — مساعد TECH RADAR.":"My name is Sabouna AI — the TECH RADAR assistant.";
+ if(/mortada|مرتضى/.test(s))return lang==="ar"?"مرتضى مطوّر عراقي وطالب أمن سيبراني، صانع Sabouna AI ومنصة مرتضى (48 مشروعاً حتى 2026-12-19)، ينشر 10 مشاريع حقيقية يومياً منذ 2026-12-15. ملفه الكامل في قسم تسليط الضوء.":"Mortada is an Iraqi developer and cybersecurity student, maker of Sabouna AI and Mortada Platform (48 projects as of 2026-12-19), publishing 10 real projects daily since 2026-12-15. See his full profile in the Spotlight section.";
+ if(/iraq|عراق/.test(s))return lang==="ar"?"قسم «مطوّرون عراقيون» يعرض حسابات GitHub الحقيقية التي تذكر العراق في موقعها، مباشرة من GitHub API.":"The Iraqi Developers section shows real GitHub accounts listing Iraq as their location, live from the GitHub API.";
+ if(/cert|شهاد/.test(s))return lang==="ar"?"جدار الإنجازات يعرض وثائق قدّمها مرتضى بنفسه؛ الشبكة لم تتحقق منها بشكل مستقل، وكل بطاقة تربط قسم المنصة الشقيقة.":"The achievements wall shows documents Mortada submitted himself; the network has not independently verified them, and each card links to the sister-platform section.";
+ if(/contact|تواصل|instagram|انستغرام|phone|هاتف/.test(s))return "Instagram @hd34 • +17633422732 • +447576061496 • GitHub Murtaza-omr";
+ if(/submit|أرسل|ارسال/.test(s))return lang==="ar"?"استخدم نموذج «أرسل مشروعك» — يُحفظ في متصفحك ويدخل قائمة اعتماد CMS المحلية.":"Use the Submit form — it saves in your browser into the local CMS approval queue.";
+ return null;
+}
+async function sendChat(){
+ const inp=$("#chatInput"),q=inp.value.trim();if(!q)return;inp.value="";
+ addMsg(q,"me");chatHist.push({role:"user",content:q});
+ const local=localAnswer(q);
+ if(local){addMsg(local,"bot");chatHist.push({role:"assistant",content:local});return}
+ addMsg(lang==="ar"?"…":"…","bot");
+ const bubble=$("#chatlog").lastChild;
+ try{
+  const r=await fetch("https://sabouna-ai-production.up.railway.app/api/assistant/chat",{method:"POST",
+   headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({message:q,project:"TECH RADAR",lang,history:chatHist.slice(-8)})});
+  if(!r.ok)throw new Error("HTTP "+r.status);
+  const d=await r.json();
+  const ans=d.reply||d.message||d.answer||d.text||"";
+  if(!ans)throw new Error("empty");
+  bubble.textContent=ans;chatHist.push({role:"assistant",content:ans});
+ }catch(e){
+  bubble.textContent=lang==="ar"?"خدمة صابونة العامة غير متاحة الآن — جرّب لاحقاً، أو اسألني عن مرتضى والمطوّرين العراقيين والشهادات والتواصل.":"The general Sabouna service is unavailable right now — try later, or ask me about Mortada, Iraqi developers, certificates or contact.";
+ }
+}
+$("#chatSend").onclick=sendChat;
+$("#chatInput").addEventListener("keydown",e=>{if(e.key==="Enter")sendChat()});
+$("#sabBall").onclick=()=>{
+ const p=$("#sabPanel");p.classList.toggle("open");
+ if(p.classList.contains("open")&&!$("#chatlog").children.length)
+  addMsg(lang==="ar"?"أهلاً! أنا صابونة AI، مساعد TECH RADAR. اسألني عن المطوّرين والمشاريع ومرتضى.":"Hi! I am Sabouna AI, the TECH RADAR assistant. Ask me about developers, projects and Mortada.","bot");
+};
+document.addEventListener("pointermove",e=>{
+ $$(".pupil").forEach(p=>{
+  const r=p.parentElement.getBoundingClientRect();
+  const dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);
+  const a=Math.atan2(dy,dx);
+  p.style.transform=`translate(${Math.cos(a)*3}px,${Math.sin(a)*3}px)`;
+ });
+});
+
+/* ---- Language ---- */
+function applyLang(){
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ $("#langBtn").textContent=lang==="ar"?"English":"العربية";
+ $$("[data-i18n]").forEach(el=>{const v=t(el.dataset.i18n);if(v)el.textContent=v});
+ $$("[data-i18n-html]").forEach(el=>{el.innerHTML=t(el.dataset.i18nHtml)});
+ $$("[data-i18n-ph]").forEach(el=>{el.placeholder=t(el.dataset.i18nPh)});
+ renderChips();renderMain();renderCerts();renderCMS();renderSaved();
+}
+$("#langBtn").onclick=()=>{lang=lang==="ar"?"en":"ar";store.set("tr-lang",lang);applyLang();
+ loadGlobalDevs();loadIraqiDevs();loadRepos();loadHN();};
+applyLang();
+loadGlobalDevs();loadIraqiDevs();loadRepos();loadHN();
+</script>
+</body>
+</html>
