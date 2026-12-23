@@ -87,7 +87,7 @@ section{padding:30px 0}
 .cert:hover{transform:translateY(-4px);border-color:var(--vio)}
 .cert img{width:100%;height:170px;object-fit:cover;object-position:top;display:block;background:#fff}
 .cert figcaption{padding:12px 14px;font-size:.88rem}.cert figcaption b{display:block}
-.cert figcaption span{color:var(--warn);font-size:.78rem}
+.cert figcaption span{color:#8fa3bf;opacity:.85;font-size:.72rem}
 form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{font-weight:700;font-size:.9rem;display:block;margin:10px 0 5px}
 .modal{position:fixed;inset:0;background:rgba(2,6,14,.82);z-index:90;display:none;place-items:center;padding:18px}
 .modal.open{display:grid}
@@ -118,6 +118,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 90px;color:var(--mut)}
 .kv{display:flex;gap:8px;flex-wrap:wrap}.kv .tag{font-size:.78rem;padding:4px 12px}
 .empty{border:1px dashed var(--line);border-radius:14px;padding:16px;color:var(--mut)}
 @media(max-width:860px){.hero{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}form .row{grid-template-columns:1fr}nav{display:none}}
+.cert-disclaimer{font-size:.78rem;color:#8fa3bf;opacity:.85;margin:6px 0 0;line-height:1.6;font-weight:400}
 </style>
 </head>
 <body>
@@ -195,7 +196,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 90px;color:var(--mut)}
 <section id="certificates">
 <div class="sec-head"><div><h2>🏆 شهادات مقدمة من مرتضى / Certificates as submitted by Mortada</h2>
 <p data-i18n="wallSub">جدار الإنجازات: فهرس موحّد يربط أقسام الشهادات في منصات الشبكة الخمس — كل بطاقة تفتح القسم الذي تعيش فيه الوثيقة.</p></div></div>
-<div class="notice">هذه الوثائق مقدمة من مرتضى نفسه ولم تتحقق الشبكة منها بشكل مستقل. / These documents were submitted by Mortada himself; the network has not independently verified them.</div>
+<p class="cert-disclaimer">وثائق مقدمة من مرتضى — لم تتحقق منها الشبكة بشكل مستقل · Submitted by Mortada; not independently verified</p>
 <div class="certgrid" id="certGrid" style="margin-top:16px"></div>
 </section>
 
@@ -238,7 +239,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 90px;color:var(--mut)}
 <li class="bi" data-ar="قناة تيليغرام @mr_8200 وبوت صابونة @SabounaAI_bot." data-en="Telegram channel @mr_8200 and the Sabouna bot @SabounaAI_bot.">قناة تيليغرام @mr_8200 وبوت صابونة @SabounaAI_bot.</li>
 </ul>
 <h3 class="bi" data-ar="الوثائق والشهادات المقدمة" data-en="Submitted documents &amp; certificates">الوثائق والشهادات المقدمة</h3>
-<div class="notice"><span class="bi" data-ar="قُدّمت 10 وثائق من مرتضى نفسه وتُعرض في جدار الإنجازات أدناه. التحقق منها ما يزال قيد الانتظار (verification pending): الشبكة لم تتحقق منها بشكل مستقل، ولا يُدّعى أبداً أنها موثّقة أو معتمدة." data-en="10 documents were presented by Mortada himself and are shown on the achievements wall below. Verification is pending: the network has not independently verified them, and they are never claimed as verified or accredited.">قُدّمت 10 وثائق من مرتضى نفسه وتُعرض في جدار الإنجازات أدناه. التحقق منها ما يزال قيد الانتظار (verification pending): الشبكة لم تتحقق منها بشكل مستقل، ولا يُدّعى أبداً أنها موثّقة أو معتمدة.</span>
+<div class="cert-disclaimer"><span class="bi" data-ar="قُدّمت 10 وثائق من مرتضى نفسه وتُعرض في جدار الإنجازات أدناه. التحقق منها ما يزال قيد الانتظار (verification pending): الشبكة لم تتحقق منها بشكل مستقل، ولا يُدّعى أبداً أنها موثّقة أو معتمدة." data-en="10 documents were presented by Mortada himself and are shown on the achievements wall below. Verification is pending: the network has not independently verified them, and they are never claimed as verified or accredited.">قُدّمت 10 وثائق من مرتضى نفسه وتُعرض في جدار الإنجازات أدناه. التحقق منها ما يزال قيد الانتظار (verification pending): الشبكة لم تتحقق منها بشكل مستقل، ولا يُدّعى أبداً أنها موثّقة أو معتمدة.</span>
 <div class="actions"><a class="mini" href="#certificates">🏆 <span class="bi" data-ar="جدار الإنجازات — 10 وثائق مقدمة، غير موثّقة" data-en="Achievements wall — 10 submitted documents, not verified">جدار الإنجازات — 10 وثائق مقدمة، غير موثّقة</span></a></div></div>
 <h3 class="bi" data-ar="روابط وتواصل" data-en="Links &amp; contact">روابط وتواصل</h3>
 <p>📞 <a href="tel:+17633422732">+17633422732</a> · 📞 <a href="tel:+447576061496">+447576061496</a><br>
@@ -404,7 +405,7 @@ Telegram: <a href="https://t.me/mr_8200" target="_blank" rel="noopener">@mr_8200
 <li><a href="https://murtaza-omr.github.io/camera-radar/" target="_blank" rel="noopener">Camera Radar</a></li>
 </ul>
 <h3 class="bi" data-ar="الوثائق / الشهادات" data-en="Documents / certificates">الوثائق / الشهادات</h3>
-<div class="notice"><span class="bi" data-ar="10 وثائق مقدمة من مرتضى نفسه، تُعرض في جدار الإنجازات. التحقق قيد الانتظار (verification pending) — لم تتحقق الشبكة منها بشكل مستقل ولا تُقدَّم أبداً كموثّقة." data-en="10 documents submitted by Mortada himself, shown on the achievements wall. Verification pending — the network has not independently verified them and they are never presented as verified.">10 وثائق مقدمة من مرتضى نفسه، تُعرض في جدار الإنجازات. التحقق قيد الانتظار (verification pending) — لم تتحقق الشبكة منها بشكل مستقل ولا تُقدَّم أبداً كموثّقة.</span>
+<div class="cert-disclaimer"><span class="bi" data-ar="10 وثائق مقدمة من مرتضى نفسه، تُعرض في جدار الإنجازات. التحقق قيد الانتظار (verification pending) — لم تتحقق الشبكة منها بشكل مستقل ولا تُقدَّم أبداً كموثّقة." data-en="10 documents submitted by Mortada himself, shown on the achievements wall. Verification pending — the network has not independently verified them and they are never presented as verified.">10 وثائق مقدمة من مرتضى نفسه، تُعرض في جدار الإنجازات. التحقق قيد الانتظار (verification pending) — لم تتحقق الشبكة منها بشكل مستقل ولا تُقدَّم أبداً كموثّقة.</span>
 <div class="actions"><a class="mini" href="#certificates">🏆 <span class="bi" data-ar="جدار الإنجازات" data-en="Achievements wall">جدار الإنجازات</span></a></div></div>
 <h3 class="bi" data-ar="مقالات الشبكة" data-en="Network articles">مقالات الشبكة</h3>
 <ul>
@@ -507,7 +508,7 @@ GitHub: <a href="https://github.com/Murtaza-omr" target="_blank" rel="noopener">
 <h3 class="bi" data-ar="تغطية خارجية" data-en="External coverage">تغطية خارجية</h3>
 <div class="extList"></div>
 <h3 class="bi" data-ar="الوثائق المقدمة (10)" data-en="Submitted documents (10)">الوثائق المقدمة (10)</h3>
-<div class="notice"><span class="bi" data-ar="وثائق مقدمة من مرتضى نفسه — غير موثّقة بشكل مستقل، والتحقق قيد الانتظار (verification pending). لا تُقدَّم أبداً كشهادات موثّقة." data-en="Documents submitted by Mortada himself — not independently verified, verification pending. Never presented as verified credentials.">وثائق مقدمة من مرتضى نفسه — غير موثّقة بشكل مستقل، والتحقق قيد الانتظار (verification pending). لا تُقدَّم أبداً كشهادات موثّقة.</span></div>
+<p class="cert-disclaimer"><span class="bi" data-ar="وثائق مقدمة من مرتضى نفسه — غير موثّقة بشكل مستقل، والتحقق قيد الانتظار (verification pending). لا تُقدَّم أبداً كشهادات موثّقة." data-en="Documents submitted by Mortada himself — not independently verified, verification pending. Never presented as verified credentials.">وثائق مقدمة من مرتضى نفسه — غير موثّقة بشكل مستقل، والتحقق قيد الانتظار (verification pending). لا تُقدَّم أبداً كشهادات موثّقة.</span></p>
 <ol id="evidenceDocs"></ol>
 <h3 class="bi" data-ar="الأرشيف" data-en="Archive">الأرشيف</h3>
 <p><a href="#spotlight">#spotlight</a> · <a href="#profile">#profile</a> · <a href="#certificates">#certificates</a> · <a href="#article/mortada-ten-projects-a-day">#article/mortada-ten-projects-a-day</a> · <a href="#newsroom">#newsroom</a> · <a href="#press-kit">#press-kit</a></p>
