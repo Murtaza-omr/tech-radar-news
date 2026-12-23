@@ -1,6 +1,6 @@
 # TECH RADAR — رادار التقنية
 
-Developer community & spotlight platform of **MURTAZA MEDIA NETWORK**, by **المبرمج مرتضى / Programmer Mortada**.
+Developer community & spotlight platform of **MURTAZA MEDIA NETWORK**, by **المطور مرتضى / Developer Mortada**.
 
 - Preview: https://murtaza-omr.github.io/tech-radar-news/
 - Repository: https://github.com/Murtaza-omr/tech-radar-news
@@ -53,7 +53,7 @@ Toggle العربية/English in the header. Use the CMS section to add/approve/
 - Phone: +17633422732 · +447576061496
 - GitHub: [Murtaza-omr](https://github.com/Murtaza-omr)
 
-© 2026 المبرمج مرتضى / Programmer Mortada — MURTAZA MEDIA NETWORK
+© 2026 المطور مرتضى / Developer Mortada — MURTAZA MEDIA NETWORK
 
 ## 2026-12-19 upgrade — profile, newsroom, press kit, media relations, evidence
 
